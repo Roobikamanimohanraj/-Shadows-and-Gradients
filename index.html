@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Shadow & Gradient</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f0f4f8;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .card {
+        width: 280px;
+        padding: 25px;
+        border-radius: 15px;
+        background: linear-gradient(135deg, #ff7eb3, #ff758c);
+        color: white;
+        text-align: center;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s ease, box-shadow 0.3s ease,
+          background 0.5s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-10px) scale(1.05);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+        background: linear-gradient(
+          135deg,
+          #6a11cb,
+          #2575fc
+        ); /* new gradient */
+      }
+
+      .card h2 {
+        margin-bottom: 15px;
+        font-size: 22px;
+      }
+
+      .card p {
+        font-size: 15px;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>Gradient Card</h2>
+      <p>
+        This is my card any doubt means contect me.<br />
+        Thank you.
+      </p>
+    </div>
+  </body>
+</html>
